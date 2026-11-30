@@ -151,6 +151,20 @@ a{color:inherit;text-decoration:none}
 
 /* ── ACTUALIDAD ── */
 .actualidad{background:var(--blanco)}
+.noticia-more{margin-top:.9rem}
+.noticia-more summary{cursor:pointer;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--verde-espiga);list-style:none}
+.noticia-more summary::-webkit-details-marker{display:none}
+.noticia-more summary::after{content:" +"}
+.noticia-more[open] summary::after{content:" −"}
+.noticia-full{margin-top:.9rem;padding-top:.9rem;border-top:1px solid var(--pergamino);font-size:13px;line-height:1.65;color:var(--tierra-siena)}
+.noticia-full p{margin-bottom:.75rem}
+.noticia-full ul{margin:0 0 .75rem 1.1rem}
+.noticia-full li{margin-bottom:.3rem}
+.colab{max-width:720px;margin:4rem auto 0;padding-top:3rem;border-top:1px solid var(--pergamino)}
+.colab h3{font-family:var(--font-serif);font-size:26px;color:var(--verde-espiga);margin-bottom:1rem}
+.colab-lead{font-family:var(--font-serif);font-size:18px;line-height:1.5;color:var(--tierra-siena)}
+.colab p{margin-bottom:1rem;line-height:1.7;font-size:15px}
+.colab-lema{margin-top:1.5rem;font-family:var(--font-serif);font-size:20px;font-weight:700;color:var(--naranja-aragon)}
 .noticias-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-bottom:2rem}
 .noticia-card{border-radius:10px;overflow:hidden;border:1px solid var(--pergamino);transition:transform .15s}
 .noticia-card:hover{transform:translateY(-3px)}
@@ -280,7 +294,7 @@ footer{background:var(--tierra-siena);color:rgba(248,244,236,.7);padding:3rem 0 
           <h2>Una asociación de personas, territorio y conocimiento</h2>
         </div>
         <div class="q-body">
-          <p>APPAMA se reactiva en 2025 impulsada por once productores aragoneses y una convicción compartida: Aragón reúne condiciones naturales, agrícolas y humanas para convertirse en una referencia en el cultivo de plantas aromáticas y medicinales.</p>
+          <p>APPAMA se reactiva en 2026 con una convicción compartida: Aragón reúne condiciones naturales, agrícolas y humanas para convertirse en una referencia en el cultivo de plantas aromáticas y medicinales.</p>
           <p>La Asociación agrupa a productores de distintas comarcas que comparten una misma idea: cultivar PAM en Aragón no debería ser una aventura en solitario.</p>
           <p>Trabajamos para que nuestros asociados tengan acceso a formación técnica, acompañamiento especializado, oportunidades comerciales y una red activa donde el conocimiento circule entre productores, técnicos, entidades e instituciones.</p>
           <p>Porque la experiencia de quien cultiva en Cinco Villas puede ayudar a quien empieza en el Bajo Aragón. Y porque el aprendizaje de una explotación puede ahorrar tiempo, errores y costes a muchas otras.</p>
@@ -292,7 +306,7 @@ footer{background:var(--tierra-siena);color:rgba(248,244,236,.7);padding:3rem 0 
           <div class="valor-card"><div class="valor-title">Rigor cercano</div><div class="valor-desc">Trabajamos con base técnica y científica, pero con un lenguaje claro, útil y pegado a la realidad del campo.</div></div>
           <div class="valor-card"><div class="valor-title">Respeto al entorno</div><div class="valor-desc">Cultivar bien también significa hacerlo de forma responsable, cuidando el suelo, el agua, la biodiversidad y el paisaje.</div></div>
         </div>
-        <div class="aliados-note">Colaboramos con el <strong style="color:var(--verde-espiga)">CITA Aragón</strong>, la Universidad de Zaragoza y el Gobierno de Aragón para reforzar la base técnica y científica del sector. Nuestro objetivo es que APPAMA sea una voz útil, reconocible y representativa donde se toman las decisiones que afectan al futuro de las plantas aromáticas y medicinales en Aragón.</div>
+        <div class="aliados-note">Llevamos años hablando y trabajando con el <strong style="color:var(--verde-espiga)">CITA Aragón</strong>; en diciembre firmaremos un convenio para que esa relación sea más formal y estructurada, y para alinearnos en la promoción, el apoyo y el desarrollo del sector de las plantas aromáticas en Aragón. Desde junio de 2026 tenemos además un convenio con el <strong style="color:var(--verde-espiga)">PLAN VERDEA</strong>, en el que participamos en formación, seguimiento, afiliación, apoyo a la explotación y apoyo a la comercialización. Contamos también con la Universidad de Zaragoza y el Gobierno de Aragón. Nuestro objetivo es que APPAMA sea una voz útil, reconocible y representativa donde se toman las decisiones que afectan al futuro de las plantas aromáticas y medicinales en Aragón.</div>
       </div>
       <div>
         <div class="q-img">
@@ -429,11 +443,11 @@ footer{background:var(--tierra-siena);color:rgba(248,244,236,.7);padding:3rem 0 
     </div>
     <div class="serv-grid">
       <div class="serv-card"><div class="serv-icon">📚</div><div class="serv-title">Formación técnica</div><p class="serv-desc">Itinerario formativo propio, desde nivel inicial hasta contenidos avanzados. Agronomía por especie, manejo del cultivo, secado, destilación, transformación, normativa y comercialización.</p></div>
-      <div class="serv-card"><div class="serv-icon">🌱</div><div class="serv-title">Acompañamiento a nuevos productores</div><p class="serv-desc">Si estás empezando —o estás valorando iniciar una explotación PAM— APPAMA te conecta con personas que ya han pasado por ese proceso. Orientación inicial y criterios prácticos.</p></div>
+      <div class="serv-card"><div class="serv-icon">🌱</div><div class="serv-title">Acompañamiento a nuevos productores</div><p class="serv-desc">Si estás empezando —o estás valorando iniciar una explotación PAM— APPAMA te conecta con personas que ya han pasado por ese proceso. Orientación inicial y criterios prácticos: formación, seguimiento, apoyo a la explotación y apoyo a la comercialización, en el marco de nuestro convenio con el PLAN VERDEA.</p></div>
       <div class="serv-card"><div class="serv-icon">✅</div><div class="serv-title">Calidad, trazabilidad y certificación</div><p class="serv-desc">Información y acompañamiento en certificación ecológica, trazabilidad y documentación para compradores. Facilitamos el acceso a estándares cada vez más demandados por el mercado.</p></div>
       <div class="serv-card"><div class="serv-icon">🤝</div><div class="serv-title">Comercialización conjunta</div><p class="serv-desc">Estamos impulsando una bolsa de oferta agrupada para mejorar la interlocución con compradores industriales, herboristas, transformadores y exportadores.</p></div>
       <div class="serv-card"><div class="serv-icon">💶</div><div class="serv-title">Ayudas y subvenciones</div><p class="serv-desc">Seguimiento de convocatorias vinculadas a PAC, Gobierno de Aragón, fondos europeos, LEADER y FEADER. Informamos, orientamos y, cuando sea posible, actuamos en colectivo.</p></div>
-      <div class="serv-card"><div class="serv-icon">🔬</div><div class="serv-title">Investigación e innovación</div><p class="serv-desc">Colaboramos con CITA Aragón y la Universidad de Zaragoza para impulsar ensayos varietales, adaptación al clima aragonés y proyectos de innovación agroalimentaria.</p></div>
+      <div class="serv-card"><div class="serv-icon">🔬</div><div class="serv-title">Investigación e innovación</div><p class="serv-desc">Llevamos años trabajando con CITA Aragón y la Universidad de Zaragoza en ensayos varietales y adaptación al clima aragonés. En diciembre firmaremos con el CITA un convenio para dar a ese trabajo un marco más formal.</p></div>
     </div>
   </div>
 </section>
@@ -495,13 +509,23 @@ footer{background:var(--tierra-siena);color:rgba(248,244,236,.7);padding:3rem 0 
       <div class="sh-line"></div>
       <span class="eyebrow">Actualidad</span>
       <h2>Lo que está pasando en APPAMA</h2>
+      <p style="margin-top:.75rem;color:var(--gris-suelo);max-width:640px">Una nueva etapa para la asociación, nuevas oportunidades de colaboración y una relación más estrecha entre el campo y la investigación.</p>
     </div>
-    <div class="noticias-grid">
-      <div class="noticia-card"><div class="ntag ntag-f">Formación</div><div class="noticia-body"><div class="noticia-date">Junio 2025</div><div class="noticia-title">Primera jornada técnica con CITA Aragón sobre lavanda y lavandín</div><p class="noticia-excerpt">Celebramos una sesión técnica de campo con participación de productores aragoneses y apoyo del Centro de Investigación y Tecnología Agroalimentaria. Una jornada orientada a compartir conocimiento práctico y reforzar la base técnica del cultivo.</p></div></div>
-      <div class="noticia-card"><div class="ntag ntag-a">Acuerdo</div><div class="noticia-body"><div class="noticia-date">Mayo 2025</div><div class="noticia-title">APPAMA firma un convenio de colaboración con CITA Aragón</div><p class="noticia-excerpt">Un paso importante para reforzar la base técnica y científica del sector PAM en nuestra comunidad. El acuerdo contempla líneas de trabajo vinculadas a ensayos, asesoramiento técnico y transferencia de conocimiento.</p></div></div>
-      <div class="noticia-card"><div class="ntag ntag-s">Sector</div><div class="noticia-body"><div class="noticia-date">Abril 2025</div><div class="noticia-title">El sector PAM crece en Europa: por qué Aragón está bien posicionado</div><p class="noticia-excerpt">El aumento de la demanda en cosmética, fitoterapia, alimentación y productos naturales abre nuevas oportunidades para productores aragoneses. Las condiciones de suelo, clima y tradición agrícola sitúan a Aragón en una posición muy interesante.</p></div></div>
+    <div class="noticias-grid" style="align-items:start">
+      <div class="noticia-card"><div class="ntag ntag-s">Asociación</div><div class="noticia-body"><div class="noticia-date">2026</div><div class="noticia-title">APPAMA, una nueva etapa para las plantas aromáticas y medicinales en Aragón</div><p class="noticia-excerpt">Reactivamos la asociación con la ilusión de recuperar un espacio de encuentro, formación y colaboración entre los productores de plantas aromáticas y medicinales de Aragón.</p><details class="noticia-more"><summary>Leer más</summary><div class="noticia-full"><p>Durante 2026 hemos reactivado la Asociación de Productores de Plantas Aromáticas y Medicinales de Aragón (APPAMA), recuperando un espacio de encuentro, colaboración y trabajo compartido entre las personas que nos dedicamos a estos cultivos.</p><p>Lo hacemos convencidos de que Aragón tiene un gran potencial para desarrollar este sector, tanto por sus condiciones naturales como por la experiencia de sus agricultores, la capacidad de sus centros de investigación y las nuevas oportunidades que están surgiendo en el ámbito agrícola.</p><p>Queremos que APPAMA sea una asociación cercana, participativa y útil. Un lugar desde el que compartir experiencias, acceder a formación especializada, resolver dudas, establecer colaboraciones y explorar nuevas fórmulas de producción, transformación y comercialización.</p><p>También queremos acompañar a quienes están pensando en iniciarse en estos cultivos, facilitando su incorporación a un sector en el que todavía tenemos mucho que aprender, compartir y construir juntos.</p><p>Reactivar APPAMA significa recuperar la ilusión por un proyecto colectivo y trabajar para que las plantas aromáticas y medicinales tengan un mayor protagonismo en el futuro agrícola de Aragón.</p></div></details></div></div>
+      <div class="noticia-card"><div class="ntag ntag-a">Colaboración</div><div class="noticia-body"><div class="noticia-date">Junio 2026</div><div class="noticia-title">APPAMA se incorpora al PLAN VERDEA: nuevas oportunidades para el sector agrícola</div><p class="noticia-excerpt">Firmamos un convenio de colaboración para participar en el desarrollo de nuevos proyectos agrovoltaicos, acompañando a los productores e impulsando el cultivo de plantas aromáticas y medicinales.</p><details class="noticia-more"><summary>Leer más</summary><div class="noticia-full"><p>En junio de 2026, APPAMA firmó un convenio de colaboración en el marco del PLAN VERDEA, una iniciativa que busca integrar la producción de energía renovable con la actividad agrícola, la biodiversidad y el desarrollo económico y social del territorio.</p><p>El PLAN VERDEA contempla una cartera de alrededor de 40 proyectos agrovoltaicos en los que está prevista la incorporación de cultivos de plantas aromáticas y medicinales, con la participación de diferentes sociedades agrícolas responsables de su explotación.</p><p>Para APPAMA, esta colaboración representa una oportunidad para ampliar la presencia de estos cultivos en Aragón, generar conocimiento y facilitar la incorporación de nuevos productores al sector.</p><p>La asociación participará en diferentes ámbitos de la implantación y desarrollo de estos proyectos:<ul><li>Formación y capacitación de los productores.</li><li>Orientación y acompañamiento en la implantación de los cultivos.</li><li>Seguimiento de la actividad agrícola e intercambio de experiencias.</li><li>Afiliación e incorporación de agricultores y sociedades agrícolas a la red asociativa.</li><li>Asistencia y apoyo al desarrollo de las explotaciones.</li><li>Apoyo a la transformación y comercialización de las producciones.</li><li>Promoción y difusión de las plantas aromáticas y medicinales.</li></ul></p><p>Creemos que la agrovoltaica puede abrir nuevas posibilidades para la agricultura aragonesa cuando se plantea desde el conocimiento del territorio, el respeto a la actividad agrícola y la colaboración con las personas que viven y trabajan en él.</p><p>Nuestra participación en el PLAN VERDEA busca contribuir a que estas iniciativas se traduzcan en una actividad agrícola real, viable y con recorrido a largo plazo.</p></div></details></div></div>
+      <div class="noticia-card"><div class="ntag ntag-f">Investigación</div><div class="noticia-body"><div class="noticia-date">Diciembre 2026 · firma prevista</div><div class="noticia-title">APPAMA y CITA Aragón, una colaboración que crece</div><p class="noticia-excerpt">Después de años de relación y colaboración, avanzamos hacia un acuerdo estable que permita acercar la investigación y el conocimiento técnico a la realidad del campo.</p><details class="noticia-more"><summary>Leer más</summary><div class="noticia-full"><p>Después de años de relación, intercambio de conocimiento y colaboración con el Centro de Investigación y Tecnología Agroalimentaria de Aragón (CITA), está prevista para finales de 2026 la firma de un convenio que permitirá dar un carácter más formal, organizado y continuado a esta relación.</p><p>El acuerdo nace de una voluntad compartida: contribuir a la promoción, el conocimiento y el desarrollo del sector de las plantas aromáticas y medicinales en Aragón, acercando la investigación y la experiencia científica a la realidad cotidiana de los productores.</p><p>Desde APPAMA queremos facilitar la conexión entre las necesidades del campo y el trabajo que desarrollan los equipos de investigación del CITA, generando espacios de colaboración en los que ambas organizaciones puedan aportar su experiencia y sus capacidades.</p><p>Entre las líneas de trabajo que se quieren impulsar se encuentran la formación técnica, la transferencia de conocimiento, el intercambio de experiencias, la investigación aplicada, la organización de jornadas y actividades divulgativas, así como la identificación de nuevas oportunidades para el sector.</p><p>El CITA aporta su experiencia científica, técnica e investigadora. APPAMA aporta el conocimiento directo de los productores, la realidad de las explotaciones agrícolas y su capacidad para trasladar las necesidades e inquietudes del sector.</p><p>Esta colaboración pretende acercar ambos mundos y favorecer que el conocimiento generado desde la investigación tenga una aplicación práctica en nuestros campos.</p><p>No partimos de cero. Recogemos el trabajo realizado durante años y damos un paso más para construir una relación estable, capaz de generar nuevas oportunidades para las plantas aromáticas y medicinales en Aragón.</p></div></details></div></div>
     </div>
-    <div style="text-align:center"><a href="#" class="btn btn-outline">Ver toda la actualidad</a></div>
+    <div style="text-align:center"><a href="#" class="btn btn-outline" id="toggle-news">Ver toda la actualidad</a></div>
+    <div class="colab" id="colaboraciones">
+      <h3>Crecer juntos, compartir conocimiento</h3>
+      <p class="colab-lead">Creemos en una agricultura conectada con su territorio, con las personas, con la investigación y con las nuevas oportunidades que surgen de la innovación.</p>
+      <p>Desde APPAMA trabajamos para establecer relaciones de colaboración con centros de investigación, universidades, administraciones públicas, empresas, sociedades agrícolas y otras organizaciones que puedan contribuir al desarrollo de las plantas aromáticas y medicinales en Aragón.</p>
+      <p>Queremos acercar el conocimiento al campo y llevar las necesidades del campo a quienes pueden ayudarnos a resolverlas.</p>
+      <p>Formar, investigar, experimentar, compartir experiencias, mejorar los procesos productivos y encontrar nuevas oportunidades comerciales son algunas de las tareas en las que queremos avanzar.</p>
+      <p>Porque el futuro de nuestro sector depende también de nuestra capacidad para colaborar.</p>
+      <div class="colab-lema">Cultivamos plantas. Compartimos conocimiento. Construimos futuro.</div>
+    </div>
   </div>
 </section>
 
@@ -511,7 +535,7 @@ footer{background:var(--tierra-siena);color:rgba(248,244,236,.7);padding:3rem 0 
     <div class="footer-grid">
       <div>
         <div class="footer-brand-name">APPAMA</div>
-        <p class="footer-brand-desc">Asociación de Productores de Plantas Aromáticas y Medicinales de Aragón. Nacimos para que cultivar PAM en nuestra comunidad deje de ser una aventura en solitario.</p>
+        <p class="footer-brand-desc">Asociación de Productores de Plantas Aromáticas y Medicinales de Aragón. Trabajamos para que cultivar plantas aromáticas y medicinales en nuestra comunidad deje de ser una aventura en solitario.</p>
         <p style="font-size:12px;color:rgba(248,244,236,.4)">info@appama.es · appama.es</p>
       </div>
       <div>
@@ -530,11 +554,14 @@ footer{background:var(--tierra-siena);color:rgba(248,244,236,.7);padding:3rem 0 
     </div>
     <hr class="footer-divider">
     <div class="footer-bottom">
-      <span>© 2025 APPAMA · Asociación de Productores de Plantas Aromáticas y Medicinales de Aragón</span>
+      <span>© 2026 APPAMA · Asociación de Productores de Plantas Aromáticas y Medicinales de Aragón</span>
       <span>Diseño: SATIL Estudio · Zaragoza</span>
     </div>
   </div>
 </footer>
 
+<script>
+document.getElementById('toggle-news').addEventListener('click',function(e){e.preventDefault();var d=document.querySelectorAll('.noticia-more');var open=Array.prototype.some.call(d,function(x){return !x.open});d.forEach(function(x){x.open=open});this.textContent=open?'Cerrar noticias':'Ver toda la actualidad'});
+</script>
 </body>
 </html>
